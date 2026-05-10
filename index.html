@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Złap Kółko - Gra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui-panel">
+        <h1>Złap Kółko</h1>
+        <div id="stats">
+            <p>Wynik: <span id="score">0</span></p>
+            <p>Życia: <span id="lives" class="hearts">❤️❤️❤️</span></p>
+            <p>Najlepszy wynik: <span id="bestScore">0</span></p>
+        </div>
+        
+        <div id="start-screen">
+            <label for="difficulty">Poziom trudności:</label>
+            <select id="difficulty">
+                <option value="1500">Łatwy (wolne kółka)</option>
+                <option value="1000" selected>Średni (standard)</option>
+                <option value="600">Trudny (szybka gra)</option>
+            </select>
+            <button id="startBtn">START GRY</button>
+        </div>
+        
+        <p id="message"></p>
+    </div>
+
+    <div id="gameArea"></div>
+
+    <script src="game.js"></script>
+</body>
+</html>
